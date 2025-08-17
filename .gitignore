@@ -1,0 +1,79 @@
+# ======================
+# General
+# ======================
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# ======================
+# Python (Desktop App - Kivy)
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+.env/
+.venv/
+venv/
+ENV/
+env/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environment
+.venv
+venv/
+
+# PyInstaller
+*.spec
+build/
+dist/
+
+# ======================
+# Arduino / ESP32 (Firmware)
+# ======================
+*.bin
+*.elf
+*.hex
+
+# Arduino build outputs
+*.ino.cpp
+*.d
+*.o
+
+# ======================
+# Android (Mobile App - Kotlin)
+# ======================
+.gradle/
+.idea/
+*.iml
+local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+# Android build outputs
+build/
+captures/
+*.apk
+*.ap_
+*.dex
+*.class
+*.jar
+*.keystore
+*.so
+*.db
+
+# ======================
+# Firebase
+# ======================
+firebase-debug.log
+firestore-debug.log
+.firebase/
